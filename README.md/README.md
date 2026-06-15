@@ -1,0 +1,13 @@
+The project includes:
+- Login tests
+- Inventory/product tests
+- Cart tests
+- Checkout tests
+- Edge case tests
+- Mobile viewport tests
+- Visual smoke / visual regression tests
+- Security input sanitation tests
+- Flaky test handling
+- Screenshots, videos, and traces on failure
+- HTML report
+- GitHub Actions CI/CD
